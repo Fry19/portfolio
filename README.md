@@ -1,7 +1,7 @@
 # Nick Freiburger — Portfolio
 
 Personal portfolio of **Nick Freiburger**, UX/UI & graphic designer based in Knoxville, Tennessee.
-Six case studies (OhYum!, The Net VR, Nantucket Bakery, Counter Solutions, Bridging Health Equity, Cinematica), an About page built from my résumé, and a contact section.
+Seven case studies (Crestline, OhYum!, The Net VR, Nantucket Bakery, Counter Solutions, Bridging Health Equity, Cinematica), an About page built from my résumé, and a contact section.
 
 
 ## Credits

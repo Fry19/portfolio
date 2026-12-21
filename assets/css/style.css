@@ -834,6 +834,21 @@ p {
   transform: translateY(-40%);
 }
 
+/* one image holding a row of screens (App Store frames) */
+.device-strip {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 92%;
+  transform: translate(-50%, -50%);
+  filter: drop-shadow(0 18px 40px rgb(0 0 0 / 0.45));
+}
+.device-strip img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 /* wide stage (2:1) — featured cards and case study covers */
 @media (min-width: 900px) {
   .stage.is-wide {
